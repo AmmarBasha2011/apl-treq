@@ -3,7 +3,7 @@
  "package": "treq",
  "version": "1.0.0",
  "title": "مكتبة treq للغة APL",
- "description": "مكتبة treq للغة APL. كلمات عربية للغة APL تلف حزمة treq.",
+ "description": "عميل HTTP عالي المستوى لـ Twisted بأسماء عربية: الطلبات والاستجابات.",
  "entry": "treq_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
